@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Roblox Company Profile</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+      body {
+        scroll-behavior: smooth;
+      }
+      .hero {
+        background: url("/tailwind/img/roblox.jpg") no-repeat center center/cover;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: white;
+        position: relative;
+      }
+      .hero::after {
+        content: "";
+        position: absolute;
+        top: 0; left: 0;
+        width: 100%; height: 100%;
+        background: rgba(0,0,0,0.6);
+      }
+      .hero-content {
+        position: relative;
+        z-index: 1;
+      }
+      .gallery-img {
+        height: 200px;
+        object-fit: cover;
+        border-radius: 10px;
+      }
+      footer {
+        background: #222831;
+        color: white;
+        padding: 20px;
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">Roblox Future</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+                data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" 
+                aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="hero" class="hero">
+      <div class="hero-content">
+        <h1 class="display-4 fw-bold">The Future of Roblox Games</h1>
+        <p class="lead">Immersive, thrilling, and unforgettable experiences await in 2030</p>
+        <a href="#about" class="btn btn-warning btn-lg mt-3">Explore More</a>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-5 bg-light">
+      <div class="container text-center">
+        <h2 class="fw-bold mb-4">About Us</h2>
+        <p class="lead">Kami adalah studio kreatif yang membangun pengalaman Roblox inovatif.  
+          Dalam 5 tahun ke depan, visi kami adalah membawa Roblox ke level baru, menghadirkan horor, petualangan, dan eksplorasi realistis dengan kualitas setara game AAA.</p>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="py-5">
+      <div class="container">
+        <h2 class="fw-bold text-center mb-5">Our Games</h2>
+        <div class="row g-4">
+
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <img src="/tailwind/img/doors.jpg" class="gallery-img card-img-top" alt="Doors">
+              <div class="card-body">
+                <h5 class="card-title">DOORS</h5>
+                <p class="card-text">Game horor survival dengan jumpscare tak terduga. Kami berencana membuatnya lebih realistis dan penuh tantangan.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <img src="/tailwind/img/the mimic.jpg" class="gallery-img card-img-top" alt="The Mimic">
+              <div class="card-body">
+                <h5 class="card-title">The Mimic</h5>
+                <p class="card-text">Horor Jepang dengan suasana mencekam. Dalam 5 tahun, kami menargetkan The Mimic jadi standar emas horor Roblox.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <img src="/tailwind/img/antartica.jpg" class="gallery-img card-img-top" alt="Expedition Antarctica">
+              <div class="card-body">
+                <h5 class="card-title">Expedition Antarctica</h5>
+                <p class="card-text">Petualangan bertahan hidup di kutub selatan. Kami ingin menambah fitur cuaca dinamis & mode multipemain VR.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="fw-bold text-center mb-4">Contact Us</h2>
+        <div class="row justify-content-center">
+          <div class="col-md-6">
+            <form>
+              <div class="mb-3">
+                <label class="form-label">Name</label>
+                <input type="text" class="form-control" placeholder="Enter your name">
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control" placeholder="Enter your email">
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Message</label>
+                <textarea class="form-control" rows="4" placeholder="Your message"></textarea>
+              </div>
+              <button class="btn btn-dark w-100">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <p class="mb-0 text-center">© 2030 Roblox Future Studio | Powered by Creativity</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
